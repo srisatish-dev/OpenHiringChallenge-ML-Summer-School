@@ -1,6 +1,0 @@
-# Week 1 environment dependencies for Jupyter verification
-jupyterlab>=4.0.0
-notebook>=7.0.0
-ipykernel>=6.0.0
-nbconvert>=7.0.0
-nbformat>=5.9.0

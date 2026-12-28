@@ -25,9 +25,7 @@ This repository documents my independent work for **Challenge 62 – ML Summer S
 ## 5. Repository Directory Structure
 ```text
 OpenHiringChallenge-ML-Summer-School/
-├── .gitignore
 ├── README.md
-├── requirements.txt
 └── Week-1/
     ├── README.md
     ├── Day-1/
@@ -62,10 +60,7 @@ OpenHiringChallenge-ML-Summer-School/
    git clone https://github.com/srisatish-dev/OpenHiringChallenge-ML-Summer-School.git
    cd OpenHiringChallenge-ML-Summer-School
    ```
-3. (Optional) Install Jupyter packages if not already present:
-   ```bash
-   pip install -r requirements.txt
-   ```
+3. Ensure `jupyterlab` or `notebook` is installed if running the Day 2 notebook.
 
 ## 8. Execution Instructions
 Run each Week 1 script from the repository root:
@@ -73,7 +68,7 @@ Run each Week 1 script from the repository root:
 python Week-1/Day-1/baseline_assessment.py
 python Week-1/Day-2/verify_environment.py
 python Week-1/Day-3/variables_and_types.py
-python Week-1/Day-3/io_practice.py --demo
+python Week-1/Day-3/io_practice.py
 python Week-1/Day-4/conditionals_and_loops.py
 ```
 
