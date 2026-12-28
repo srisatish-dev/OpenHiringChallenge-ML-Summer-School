@@ -1,4 +1,4 @@
-# Week 1 – ML Summer School 2026
+# Week 1 – Challenge 62: ML Summer School 2026
 
 **Goal:** Build Python fundamentals, verify the local setup, and record baseline results.
 

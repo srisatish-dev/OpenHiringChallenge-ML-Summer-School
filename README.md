@@ -1,7 +1,6 @@
-# OpenHiringChallenge – ML Summer School 2026
+# Challenge 62: ML Summer School 2026
 
-**Challenge:** Challenge 62 – ML Summer School 2026  
-**Organizer:** Amazon | **Domain:** AI & Data Intelligence
+**Organizer:** Amazon | **Domain:** Domain 1 – AI & Data Intelligence
 
 ---
 
