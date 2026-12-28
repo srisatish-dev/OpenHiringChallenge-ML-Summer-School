@@ -15,8 +15,7 @@ OpenHiringChallenge-ML-Summer-School/
     ├── day_02_setup/          # Python, Jupyter, and Git verification
     ├── day_03_variables_io/   # Variables, data types, and I/O
     ├── day_04_control_flow/   # Conditional and loop tasks
-    ├── day_05_summary/        # Week 1 summary notes
-    └── artifacts/             # Execution outputs and screenshots
+    └── day_05_summary/        # Week 1 summary notes
 ```
 
 ---
