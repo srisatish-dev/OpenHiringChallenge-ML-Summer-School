@@ -1,25 +1,24 @@
-score = 86
+score = int(input("Enter score (0-100): "))
 if score >= 90:
-    grade = "A"
+    print("Grade: A")
 elif score >= 80:
-    grade = "B"
+    print("Grade: B")
 elif score >= 70:
-    grade = "C"
+    print("Grade: C")
 elif score >= 60:
-    grade = "D"
+    print("Grade: D")
 else:
-    grade = "F"
-print("1. Grade for 86:", grade)
+    print("Grade: F")
 
-n = 17
-is_prime = True
+n = int(input("\nEnter a number to check prime: "))
+is_prime = n > 1
 for i in range(2, n):
     if n % i == 0:
         is_prime = False
         break
-print("2. Is 17 prime?:", is_prime)
+print("Prime:" , is_prime)
 
-num = 12321
+num = int(input("\nEnter a positive integer for digit analysis: "))
 temp = num
 rev = 0
 digit_sum = 0
@@ -28,22 +27,23 @@ while temp > 0:
     digit_sum += d
     rev = rev * 10 + d
     temp //= 10
-print("3. 12321 -> sum:", digit_sum, "reversed:", rev, "palindrome:", num == rev)
+print("Digit sum:", digit_sum, "| Reversed:", rev, "| Palindrome:", num == rev)
 
-print("4. Triangle pattern:")
-for i in range(1, 5):
+rows = int(input("\nEnter rows for triangle pattern: "))
+for i in range(1, rows + 1):
     for j in range(1, i + 1):
         print(j, end=" ")
     print()
 
-values = [12, 7, 19, 4, 8]
+count = int(input("\nHow many numbers to analyze? "))
+total = 0
 even_count = 0
 odd_count = 0
-total = 0
-for v in values:
-    total += v
-    if v % 2 == 0:
+for i in range(count):
+    val = int(input("Enter number: "))
+    total += val
+    if val % 2 == 0:
         even_count += 1
     else:
         odd_count += 1
-print("5. Total:", total, "Even:", even_count, "Odd:", odd_count)
+print("Total:", total, "| Even:", even_count, "| Odd:", odd_count)

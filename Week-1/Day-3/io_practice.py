@@ -1,6 +1,11 @@
 name = "Satish"
-hours_studied = 3.5
-exercises_done = 5
+hours_studied = float(input("Enter study hours: "))
+exercises_done = int(input("Enter exercises completed: "))
 
-avg_minutes = (hours_studied * 60) / exercises_done
-print(f"Learner: {name} | Study Hours: {hours_studied:.1f} | Exercises: {exercises_done} | Avg/Exercise: {avg_minutes:.1f} mins")
+if exercises_done > 0:
+    avg_minutes = (hours_studied * 60) / exercises_done
+    print("Average minutes per exercise:", round(avg_minutes, 1))
+else:
+    print("No exercises completed yet.")
+
+print(f"Learner: {name} | Study Hours: {hours_studied} | Exercises: {exercises_done}")
