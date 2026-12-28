@@ -26,7 +26,7 @@ OpenHiringChallenge-ML-Summer-School/
 
 | Day | Topic | Files | Status |
 | :--- | :--- | :--- | :--- |
-| Day 1 | Baseline Assessment | `python_logic_check.py`, `data_concepts.md`, `day1_notes.md` | Done |
+| Day 1 | Baseline Assessment | `python_logic_check.py`, `logic_exercises.md`, `data_concepts.md`, `day1_notes.md` | Done |
 | Day 2 | Environment Setup | `check_tools.py`, `setup_notes.md`, `intro_notebook.ipynb` | Done |
 | Day 3 | Variables & I/O | `types_demo.py`, `user_io_demo.py` | Done |
 | Day 4 | Conditionals & Loops | `loops_conditions_tasks.py` | Done |

@@ -1,19 +1,29 @@
-# Day 1: Data Literacy Notes
+# Data Literacy – Day 1 Baseline
 
-## 1. Data Categories
-- **Structured Data:** Organized in rows and columns (e.g., CSV tables, relational databases).
-- **Semi-Structured Data:** Uses tags or key-value hierarchies without a rigid table schema (e.g., JSON, XML).
-- **Unstructured Data:** Raw text, images, audio, and video without a predefined tabular schema.
+## 1. Dataset Structure
+A tabular dataset organizes data in rows (records) and columns (features/attributes).
 
-## 2. Variable Measurement Scales
-- **Nominal:** Unordered categories (e.g., city, department).
-- **Ordinal:** Ordered categories without fixed numeric intervals (e.g., low/medium/high).
-- **Interval:** Numeric scale with equal intervals but no true zero (e.g., temperature in Celsius).
-- **Ratio:** Numeric scale with equal intervals and a true zero (e.g., age, score, duration).
+| Roll No | Name | Hours Studied | Quiz Score |
+| :--- | :--- | :---: | :---: |
+| 101 | Aarav | 4.5 | 88 |
+| 102 | Diya | 3.0 | 76 |
+| 103 | Karthik | 5.5 | 94 |
+| 104 | Meera | 4.0 | 82 |
 
-## 3. Data Quality Awareness
-Before analyzing any dataset, check for:
-1. **Missing values** (`None`, `NaN`, empty strings)
-2. **Duplicate records**
-3. **Inconsistent types or units** (e.g., `"85"` stored as string instead of integer `85`)
-4. **Outliers** that skew the arithmetic mean compared to the median
+## 2. Data Types
+- **Numerical:** Quantities measured or counted (e.g., `Hours Studied`, `Quiz Score`, `Age`).
+- **Categorical:** Labels or groups (e.g., `Department`, `City`, `Grade`).
+
+## 3. Data Quality Checks
+- **Missing values:** Empty or `None`/`NaN` entries.
+- **Duplicates:** Repeated rows representing the same record.
+- **Outliers:** Extreme values far from the rest of the distribution.
+- **Inconsistent formats:** Mixed units or date formats in the same column.
+
+## 4. Basic Summary Statistics
+For `[78, 80, 85, 90, 92]`:
+- **Mean:** `85.0`
+- **Median:** `85`
+- **Minimum:** `78`
+- **Maximum:** `92`
+- **Range:** `14`
