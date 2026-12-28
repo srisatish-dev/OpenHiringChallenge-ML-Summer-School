@@ -10,14 +10,14 @@
 ```text
 OpenHiringChallenge-ML-Summer-School/
 ├── README.md
-└── Week-1/
+└── week_01/
     ├── README.md
-    ├── Day-1/   # Python, logic, and data literacy baseline
-    ├── Day-2/   # Python, Jupyter, and Git verification
-    ├── Day-3/   # Variables, data types, and I/O
-    ├── Day-4/   # Conditional and loop exercises
-    ├── Day-5/   # Week 1 baseline results
-    └── evidence/
+    ├── day_01_baseline/       # Python, logic, and data literacy baseline
+    ├── day_02_setup/          # Python, Jupyter, and Git verification
+    ├── day_03_variables_io/   # Variables, data types, and I/O
+    ├── day_04_control_flow/   # Conditional and loop tasks
+    ├── day_05_summary/        # Week 1 summary notes
+    └── artifacts/             # Execution outputs and screenshots
 ```
 
 ---
@@ -26,22 +26,22 @@ OpenHiringChallenge-ML-Summer-School/
 
 | Day | Topic | Files | Status |
 | :--- | :--- | :--- | :--- |
-| Day 1 | Baseline Assessment | `baseline_assessment.py`, `data_literacy_notes.md`, `learning_log.md` | Done |
-| Day 2 | Environment Setup | `verify_environment.py`, `environment_setup.md`, `welcome_notebook.ipynb` | Done |
-| Day 3 | Variables & I/O | `variables_and_types.py`, `io_practice.py` | Done |
-| Day 4 | Conditionals & Loops | `conditionals_and_loops.py` | Done |
-| Day 5 | Baseline Results | `baseline_results.md` | Done |
+| Day 1 | Baseline Assessment | `python_logic_check.py`, `data_concepts.md`, `day1_notes.md` | Done |
+| Day 2 | Environment Setup | `check_tools.py`, `setup_notes.md`, `intro_notebook.ipynb` | Done |
+| Day 3 | Variables & I/O | `types_demo.py`, `user_io_demo.py` | Done |
+| Day 4 | Conditionals & Loops | `loops_conditions_tasks.py` | Done |
+| Day 5 | Summary | `week1_report_notes.md` | Done |
 
 ---
 
 ## Quick Run
 
 ```bash
-python Week-1/Day-1/baseline_assessment.py
-python Week-1/Day-2/verify_environment.py
-python Week-1/Day-3/variables_and_types.py
-python Week-1/Day-3/io_practice.py
-python Week-1/Day-4/conditionals_and_loops.py
+python week_01/day_01_baseline/python_logic_check.py
+python week_01/day_02_setup/check_tools.py
+python week_01/day_03_variables_io/types_demo.py
+python week_01/day_03_variables_io/user_io_demo.py
+python week_01/day_04_control_flow/loops_conditions_tasks.py
 ```
 
 **Tools:** Python 3.13 · JupyterLab · Git · VS Code
