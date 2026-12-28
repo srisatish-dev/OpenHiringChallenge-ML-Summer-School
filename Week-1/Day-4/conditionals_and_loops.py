@@ -1,47 +1,49 @@
-import math
+score = 86
+if score >= 90:
+    grade = "A"
+elif score >= 80:
+    grade = "B"
+elif score >= 70:
+    grade = "C"
+elif score >= 60:
+    grade = "D"
+else:
+    grade = "F"
+print("1. Grade for 86:", grade)
 
-def classify_grade(score):
-    if score >= 90:
-        return "A"
-    elif score >= 80:
-        return "B"
-    elif score >= 70:
-        return "C"
-    elif score >= 60:
-        return "D"
-    return "F"
+n = 17
+is_prime = True
+for i in range(2, n):
+    if n % i == 0:
+        is_prime = False
+        break
+print("2. Is 17 prime?:", is_prime)
 
-def is_prime(n):
-    if n < 2:
-        return False
-    for i in range(2, math.isqrt(n) + 1):
-        if n % i == 0:
-            return False
-    return True
+num = 12321
+temp = num
+rev = 0
+digit_sum = 0
+while temp > 0:
+    d = temp % 10
+    digit_sum += d
+    rev = rev * 10 + d
+    temp //= 10
+print("3. 12321 -> sum:", digit_sum, "reversed:", rev, "palindrome:", num == rev)
 
-def analyze_digits(n):
-    original = n
-    total = 0
-    rev = 0
-    while n > 0:
-        d = n % 10
-        total += d
-        rev = rev * 10 + d
-        n //= 10
-    return total, rev, original == rev
+print("4. Triangle pattern:")
+for i in range(1, 5):
+    for j in range(1, i + 1):
+        print(j, end=" ")
+    print()
 
-def print_triangle(rows):
-    for i in range(1, rows + 1):
-        print(" ".join(str(j) for j in range(1, i + 1)))
-
-def dataset_stats(values):
-    even_count = sum(1 for v in values if v % 2 == 0)
-    odd_count = len(values) - even_count
-    return min(values), max(values), sum(values), even_count, odd_count
-
-print("1. Grade for 86:", classify_grade(86))
-print("2. Primes < 20:", [x for x in range(1, 20) if is_prime(x)])
-print("3. Digit analysis 12321:", analyze_digits(12321))
-print("4. Triangle (rows=4):")
-print_triangle(4)
-print("5. Stats (min, max, sum, even, odd):", dataset_stats([12, 7, 19, 4, 8]))
+values = [12, 7, 19, 4, 8]
+even_count = 0
+odd_count = 0
+total = 0
+for v in values:
+    total += v
+    if v % 2 == 0:
+        even_count += 1
+    else:
+        odd_count += 1
+print("5. Total:", total, "Even:", even_count, "Odd:", odd_count)
